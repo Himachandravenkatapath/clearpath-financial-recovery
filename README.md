@@ -2,6 +2,8 @@
 
 An AI-assisted platform that helps users manage loans, understand their financial health, get AI-based debt settlement predictions, and generate professional negotiation letters — powered by Google Gemini.
 
+Demo link: https://clearpath-financial-recovery.onrender.com
+
 ## Features
 
 - User registration and login
